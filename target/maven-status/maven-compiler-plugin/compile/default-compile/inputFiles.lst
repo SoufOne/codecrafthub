@@ -1,0 +1,9 @@
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/CodeCraftHubApplication.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/controller/CourseController.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/exception/CourseNotFoundException.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/exception/CourseStorageException.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/exception/GlobalExceptionHandler.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/model/Course.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/model/CourseStats.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/model/CourseStatus.java
+/Users/soufiane/IdeaProjects/codecrafthub/src/main/java/com/codecrafthub/service/CourseService.java
